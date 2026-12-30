@@ -1,6 +1,6 @@
 # Featherlight · Windows backup
 
-Private archive of `featherlight.wasm`, attributed to **a9eel** in the accompanying Discord post. The uploaded component is unmodified. Source code, a redistribution license and the native library were not included.
+Archive of `featherlight.wasm`, attributed to **a9eel** in the accompanying Discord post. The uploaded component is unmodified. Source code, a redistribution license and the native library were not included.
 
 **Incomplete backup:** The component references [featherlight-0.3.1.dll](https://raw.githubusercontent.com/9at00/featherlight/main/library/featherlight-0.3.1.dll). Both that link and [the original repository](https://github.com/9at00/featherlight) returned 404 on December 31, 2026. The plugin has not been run or audited.
 
